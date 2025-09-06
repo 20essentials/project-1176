@@ -1,0 +1,32 @@
+body {
+  background: linear-gradient(
+      0deg ,
+      hsla(0 100% 50% / 80%),
+      hsla(0 100% 50% / 0) 75%
+    ),
+    linear-gradient(
+      60deg ,
+      hsla(60 100% 50% / 80%),
+      hsla(60 100% 50% / 0) 75%
+    ),
+    linear-gradient(
+      120deg ,
+      hsla(120 100% 50% / 80%),
+      hsla(120 100% 50% / 0) 75%
+    ),
+    linear-gradient(
+      180deg ,
+      hsla(180 100% 50% / 80%),
+      hsla(180 100% 50% / 0) 75%
+    ),
+    linear-gradient(
+      240deg ,
+      hsla(240 100% 50% / 80%),
+      hsla(240 100% 50% / 0) 75%
+    ),
+    linear-gradient(
+      300deg ,
+      hsla(300 100% 50% / 80%),
+      hsla(300 100% 50% / 0) 75%
+    );
+}
